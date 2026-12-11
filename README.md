@@ -374,7 +374,4 @@ BigQuery's free tier (1 TB of queries a month) covers the full 2.35M-row dataset
 
 [MIT](LICENSE).
 
-## 🙏 Acknowledgements
 
-- Project structure and original SQL Server scripts based on the [Data With Baraa](https://www.youtube.com/@datawithbaraa) SQL Data Warehouse course.
-- Dataset: [Contoso Data Generator V2](https://github.com/sql-bi/Contoso-Data-Generator-V2-Data) by SQLBI.
